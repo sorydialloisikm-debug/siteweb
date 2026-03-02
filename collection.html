@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections</title>
+
+    <style>
+body{
+    background-color: #8B4513;
+    
+}
+        h1
+        {
+            text-align: center;
+            color: #FFFFFF;
+            padding-bottom: 10px;
+
+        }
+
+        /** barre de recherche **/
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px; /* Espace avec les cartes en dessous */
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #eee;
+    border-right: none; /* Pour coller au bouton */
+    border-radius: 25px 0 0 25px; /* Arrondi à gauche uniquement */
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#searchInput:focus {
+    border-color: #ffd700; /* Rappel du jaune de ton logo au clic */
+}
+
+.search-btn {
+    padding: 12px 25px;
+    background-color: #000; /* Noir comme ton texte principal */
+    color: white;
+    border: 2px solid #000;
+    border-radius: 0 25px 25px 0; /* Arrondi à droite uniquement */
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-btn:hover {
+    background-color: #333;
+}
+
+
+         /* Section Collections */
+.collections-section {
+    padding: 60px 20px;
+    background-color: #fff; /* Fond blanc pour trancher avec le jaune du haut */
+}
+
+.collections-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    color: #2E8B57;
+}
+
+/* Grille flexible */
+.collections-galerie {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cartes individuelles */
+.collection-img {
+    background: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #eee;
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.collection-img:hover {
+    transform: translateY(-10px); /* Petit effet de survol */
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 400px; /* Hauteur de l'image */
+    background-color: #ffd700; /* Rappel du jaune du logo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/**Button panire**/
+.add-to-cart-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    width: 100%;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #ffd700; 
+    color: #000;
+}
+
+
+
+
+
+    </style>
+
+
+</head>
+
+
+
+
+
+<body>
+    <h1>Les Tops Modèle de la Culture Africaine</h1>
+    
+        <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Rechercher un modèle (ex: chemise, kaftan...)" />
+    <button type="submit" class="search-btn">
+        <i class="fas fa-search"></i> 🔍
+    </button>
+</div>
+
+
+    <section id="collections" class="collections-section">
+    <h2>Kaftan Royale</h2>
+
+
+    <div class="collections-galerie">
+
+        <div class="collection-img">
+            <div class="image-placeholder">
+              <img src="gal1.png" alt="">
+            </div> 
+            <br>
+            <h3>Agbada Stripe Prestige</h3>
+            <p>CFA 65 000</p>
+         <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+
+        <div class="collection-img">
+            <div class="image-placeholder">
+              <img src="gal2.png" alt="">
+            </div>
+            <br>
+            <h3>Kaftan Simple</h3>
+            <p>CFA 35 000</p>
+            <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+
+        <div class="collection-img">
+            <div class="image-placeholder">
+            <img src="gal3.png" alt="">
+            </div>
+            <br>
+            <h3>Kaftan Royal </h3>
+            <p>CFA 55 000</p>
+
+            
+            <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+    </div>
+
+
+    <br>
+    <h2>Chemises </h2>
+    <div class="collections-galerie">
+
+        <div class="collection-img">
+            <div class="image-placeholder">
+              <img src="chemise1.png" alt="">
+            </div>
+            <br>
+            <h3>Chemise Élégance Urbaine</h3>
+            <p>CFA 16 000</p>
+
+            
+            <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+
+        <div class="collection-img">
+            <div class="image-placeholder">
+              <img src="chemise2.png" alt="">
+            </div>
+            <br>
+            <h3>Chemise Graphique</h3>
+            <p>CFA 20 000</p>
+           <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+        <div class="collection-img">
+            <div class="image-placeholder">
+            <img src="chemise3.png" alt="">
+            </div>
+            <br>
+            <h3>Chemise Motifs Abstraits Terracotta</h3>
+            <p> CFA 18 000</p>
+            <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+    </div>
+
+    
+<br>
+    <h2>Chaussures</h2>
+    <div class="collections-galerie">
+
+        <div class="collection-img">
+            <div class="image-placeholder">
+              <img src="choes1.png" alt="">
+            </div>
+            <br>
+            <h3>Black Mocassin</h3>
+            <p>CFA 70 000</p>
+            <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+
+        <div class="collection-img">
+            <div class="image-placeholder">
+              <img src="choes2.png" alt="">
+            </div>
+            <br>
+            <h3>Tongs Classique</h3>
+            <p>CFA 20 000</p>
+            <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+        
+        <div class="collection-img">
+            <div class="image-placeholder">
+            <img src="choes3.png" alt="">
+            </div>
+            <br>
+            <h3>Sandale Africaine</h3>
+            <p>CFA 10 000</p>
+            <button class="add-to-cart-btn">Ajouter au Panier</button>
+        </div>
+    </div>
+
+
+</section>
+
+
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRICAN FASHION</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap"/>
+
+</head>
+<body>
+
+    <!-- Header -->
+ <header>
+ 
+  <nav class="navbar">
+     <a href="#" class="logo">African Fashion</a>
+  <div class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰</div>
+
+  <ul class="nav-links">
+    <li><a href="#" class="active">ACCUEIL</a></li>
+        <li><a href="#propos">A PROPOS</a></li>
+        <li><a href="collection.html" target="_blank">COLLECTIONS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+
+  </ul>
+
+   <div class="nav-icons">
+        <a href="#">🛍 CFA0.00</a>
+      </div>
+  </nav>
+
+  <div class="text-principal">
+    <h1>BIENVENUE CHEZ</h1>
+    <p>AFRICAN FASHION</p>
+  </div>
+ </header>
+
+ <!-- A-PROPOS -->
+
+ <section id="propos" class="section-propos">
+
+    <div class="container-propos">
+        <div class="image-propos">
+            <img src="img-propos.png" alt="L'artisanat chez African Fashion">
+        </div>
+
+        <div class="text-histoire">
+            <span>Notre Histoire</span>
+            <h2>L'élégance africaine, entre tradition et modernité</h2>
+            <p>
+                Chez African Fashion, nous croyons que chaque vêtement raconte une histoire. 
+                Inspirés par les motifs vibrants des Kaftan et la noblesse du Bogolan, nous créons 
+                des pièces uniques qui célèbrent l'héritage culturel africain.
+            </p>
+            <p>
+                Chaque pièce est confectionnée avec soin, en respectant les méthodes 
+                artisanales pour vous offrir une qualité exceptionnelle et un style intemporel.
+            </p>
+            <a href="collection.html" class="btn-decouvrir">Découvrir nos créations</a>
+        </div>
+    </div>
+</section>
+
+
+<!-- Contact -->
+
+<section id="contact">
+
+
+<div class="contact-container">
+    <div class="contact-info">
+        <h2>Parlons de votre projet mode</h2>
+        <p>Une question sur nos collections en Bogolan, 
+          nos broderies ou une demande de sur-mesure ?
+           Nous sommes là pour vous accompagner.</p>
+        
+        <div class="details-item">
+            <strong>Atelier & Showroom</strong>
+             Dakar, Sénégal
+        </div>
+        
+        <div class="details-item">
+            <strong>WhatsApp & Téléphone</strong>
+            +221 77 719 03 08
+        </div>
+        
+        <div class="details-item">
+            <strong>Email</strong>
+            contact@africanfashion.com
+        </div>
+    </div>
+
+    <form class="contact-form">
+        <div class="form-group">
+            <label for="name">Votre Nom</label>
+            <input type="text" id="name" placeholder="Ex: Sory Diallo" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Votre Email</label>
+            <input type="email" id="email" placeholder="Ex: sory@email.com" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" placeholder="Sur-mesure, Livraison, Partenariat...">
+        </div>
+        
+        <div class="form-group">
+            <label for="message">Votre Message</label>
+            <textarea id="message" rows="5" placeholder="Dites-nous tout..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit">Envoyer le message</button>
+    </form>
+</div>
+
+</section>
+
+ <!-- Footer -->
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h3>African Fashion</h3>
+            <p>L'élégance du patrimoine africain à travers des créations contemporaines et durables. Chaque pièce raconte une histoire.</p>
+            <div class="footer-socials">
+                <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Collections</h4>
+            <ul>
+                <li><a href="collection.html" target="_blank">Nouvelle Collection</a></li>
+                <li><a href="#">Prêt-à-porter</a></li>
+                <li><a href="#">Accessoires</a></li>
+                <li><a href="#">Sur-mesure</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Assistance</h4>
+            <ul>
+                <li><a href="#">Guide des tailles</a></li>
+                <li><a href="#">Livraison & Retours</a></li>
+                <li><a href="#">Suivre ma commande</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Restez inspiré(e)</h4>
+            <p>Inscrivez-vous pour recevoir nos looks de saison.</p>
+            <form class="footer-form">
+                <input type="email" placeholder="Votre email" required>
+                <button type="submit">OK</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 African Fashion. Fièrement créé à Dakar. | <a href="#">Mentions Légales</a></p>
+    </div>
+</footer>
+
+
+
+</body>
+</html>
